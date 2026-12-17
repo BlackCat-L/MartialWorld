@@ -47,8 +47,11 @@ Temp/
 screenshot.png
 *.log
 
-# Python venv under plugins
+# Python venv / bytecode
 **/MCP/.venv/
+**/__pycache__/
+*.pyc
+*.pyo
 
 # Large local-only caches (keep if you intentionally track them)
 *.apk
