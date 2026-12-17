@@ -1,0 +1,59 @@
+# Unity generated
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+MemoryCaptures/
+Recordings/
+
+# IDE / VS
+.vs/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+*.pidb.meta
+*.pdb.meta
+*.mdb.meta
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Crash / dumps
+sysinfo.txt
+crashlytics-build.properties
+
+# Local tooling / caches
+.gladekit/
+.codely-cli/
+.codelyignore
+Temp/
+screenshot.png
+*.log
+
+# Python venv under plugins
+**/MCP/.venv/
+
+# Large local-only caches (keep if you intentionally track them)
+*.apk
+*.aab
+
+# 原作美术素材体量大且不宜二次分发；本地保留，不进公开仓库。
+# 导入器仍可回退到本机 F:\流星蝴蝶剑\... 路径。
+Assets/Art/
